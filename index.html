@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PayLink PK</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>PayLink PK</h1>
+<p>Secure Digital Payments</p>
+
+<input type="tel" id="phone" placeholder="03XXXXXXXXX">
+
+<button id="loginBtn">Send OTP</button>
+
+<p id="status"></p>
+  </div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyD6IvVzrkN3IrKAHWMpalRm7vazztU4Hwo",
+  authDomain: "paylink-pk.firebaseapp.com",
+  projectId: "paylink-pk",
+  storageBucket: "paylink-pk.firebasestorage.app",
+  messagingSenderId: "307458420528",
+  appId: "1:307458420528:web:7be29ed5d1173d8bd1a2f5",
+  measurementId: "G-WKZ8YC6YDF"
+};
+
+firebase.initializeApp(firebaseConfig);
+</script>
+
+  <script src="script.js"></script>
+</body>
+</html>
